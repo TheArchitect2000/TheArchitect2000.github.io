@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reza Ramezan | AI agents, IoT security, R&amp;D leadership</title>
-<meta name="description" content="Reza Ramezan builds secure AI agents and IoT systems and leads the research and engineering teams that build them. Ph.D. (UBC), four patents, twelve peer-reviewed papers.">
+<title>Reza Ramezan | Production AI agents, AI security, R&amp;D leadership</title>
+<meta name="description" content="Reza Ramezan builds and secures production AI agents and leads the teams that build them. 15+ years in security and engineering, Ph.D. (UBC), four patents, twelve peer-reviewed papers, four universities.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Literata:opsz,wght@7..72,400;7..72,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -101,6 +101,22 @@ h2{font:800 clamp(1.6rem,3vw,2.2rem)/1.1 var(--display);letter-spacing:-.025em}
 
 footer{padding:40px 0 56px;font:400 .82rem/1.5 var(--mono);color:var(--graphite)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
+
+/* scale strip */
+.scale{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1.5px solid var(--ink);margin-top:clamp(28px,4vw,44px)}
+.scale div{padding:18px 14px 4px 0;border-right:1px solid var(--rule)}
+.scale div:last-child{border-right:0}
+.scale b{display:block;font:800 clamp(1.7rem,3.2vw,2.4rem)/1 var(--display);letter-spacing:-.03em}
+.scale span{display:block;font:400 .78rem/1.4 var(--mono);color:var(--graphite);margin-top:6px}
+@media (max-width:900px){.scale{grid-template-columns:repeat(3,minmax(0,1fr))}.scale div:nth-child(3){border-right:0}}
+@media (max-width:520px){.scale{grid-template-columns:repeat(2,minmax(0,1fr))}.scale div{border-right:0}}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,28px)}
+.case{border-top:1.5px solid var(--ink);padding-top:14px}
+.case b{display:block;font:800 clamp(1.8rem,3.4vw,2.5rem)/1 var(--display);letter-spacing:-.03em}
+.case .unit{font:400 .8rem/1.4 var(--mono);color:var(--graphite)}
+.case h3{font:700 1.08rem/1.3 var(--display);margin:12px 0 6px}
+.case p{font-size:.98rem;color:var(--graphite)}
+@media (max-width:900px){.cases{grid-template-columns:1fr 1fr}}@media (max-width:600px){.cases{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -112,7 +128,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
 <header class="top"><div class="wrap">
   <a class="mark" href="#">Reza Ramezan</a>
   <nav class="nav" aria-label="Sections">
-    <a href="#work">Work</a><a href="#patents">Patents</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a>
+    <a href="#work">Work</a><a href="#scale">Security</a><a href="#leadership">Leadership</a><a href="#patents">Patents</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#contact">Contact</a>
   </nav>
 </div></header>
 
@@ -120,10 +136,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
 <section class="hero"><div class="wrap">
   <div>
     <img class="portrait" src="photo.jpg" alt="Reza Ramezan" width="96" height="120">
-    <p class="kicker">AI agents, IoT security and R&amp;D leadership</p>
-    <h1>I build secure AI agents and IoT systems, and I lead the teams that build them.</h1>
-    <p class="lede">I'm Head of AI Engineering at Fides Innova, where I coded the agent layer of a production agentic AI platform on AWS. Before that I led research teams at Huawei Canada and the Cardano Foundation.</p>
-    <p>I have a Ph.D. from UBC, four patents and twelve peer-reviewed papers. I&rsquo;ve worked at Huawei Canada, the Cardano Foundation, TELUS and AT&amp;T, and designed security for Best Buy, BC Hydro, PHSA and UBC.</p>
+    <p class="kicker">AI engineering, AI security and R&amp;D leadership</p>
+    <h1>I build and secure production AI agents, and I lead the teams that build them.</h1>
+    <p class="lede">I'm Head of AI Engineering at Fides Innova, where I coded the agent layer of a production agentic AI platform on AWS. Before that I led research and engineering teams at Huawei Canada, the Cardano Foundation and Metis, and spent eight years in security architecture and operations for utilities, retail, gaming and healthcare.</p>
+    <p>Experience at Huawei Canada, Cardano Foundation, TELUS and AT&amp;T, plus security architecture for Best Buy, BC Hydro, PHSA and UBC. Ph.D. from UBC, AWS Certified AI Practitioner, and I teach cloud computing and agentic AI at Cal State San Marcos.</p>
     <div class="links">
       <a href="https://www.linkedin.com/in/rramezan/">LinkedIn</a>
       <a href="https://github.com/TheArchitect2000">GitHub</a>
@@ -131,7 +147,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
       <a href="https://www.youtube.com/@TheArchitectTraining/playlists">YouTube</a>
     </div>
   </div>
-
   <figure class="fig" aria-labelledby="fig1cap">
     <svg viewBox="0 0 520 400" role="img" aria-label="Patent-style drawing: a sensor and an AI agent each send a claim with a proof to a verifier, which checks it against a commitment before anything acts on it.">
       <!-- 102 sensor -->
@@ -171,18 +186,26 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
     </svg>
     <figcaption id="fig1cap"><b>FIG. 1</b> A reading from a sensor (102) or a decision from an agent (104) travels with a proof (106). The verifier (108) checks it against a commitment made in advance (110), and the system acts (112) only if the proof checks. This is the idea behind zk-IoT and zk-A2A.</figcaption>
   </figure>
+  <div class="scale" aria-label="Career in numbers">
+    <div><b>15+</b><span>years in security and engineering</span></div>
+    <div><b>4</b><span>patents</span></div>
+    <div><b>12</b><span>peer-reviewed papers · 340 citations</span></div>
+    <div><b>~80%</b><span>model-serving cost cut in production</span></div>
+    <div><b>280+</b><span>stores and casinos in my security projects</span></div>
+    <div><b>4</b><span>universities where I've taught</span></div>
+  </div>
 </div></section>
 
 <section class="band" id="work"><div class="wrap">
   <div class="head">
     <p class="kicker">Selected work</p>
-    <div><h2>Selected systems</h2>
-      <p>Each one was deployed or has public code and documentation.</p></div>
+    <div><h2>Systems I built</h2>
+      <p>My recent production AI work, and the zero-knowledge systems behind my patents and papers. Each one was deployed or has public code.</p></div>
   </div>
   <div class="work">
 
     <article class="item">
-      <figure class="fig"><svg viewBox="0 0 460 120" role="img" aria-label="Drawing: requests pass through a router that sends each task to the cheapest model that meets its quality bar.">
+<figure class="fig"><svg viewBox="0 0 460 120" role="img" aria-label="Drawing: requests pass through a router that sends each task to the cheapest model that meets its quality bar.">
         <rect class="ln" x="10" y="44" width="70" height="34" rx="3"/><path class="ln" d="M80 61 H140"/>
         <path class="ln" d="M140 61 l30 -30 l30 30 l-30 30 z"/>
         <path class="ln" d="M200 61 C240 61 240 22 280 22 H320"/><path class="ln" d="M200 61 H320"/><path class="ln" d="M200 61 C240 61 240 100 280 100 H320"/>
@@ -191,21 +214,54 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
         <text class="lbl" x="10" y="100">REQUEST</text>
       </svg><figcaption><b>FIG. 2</b> Router (202) picks the cheapest model that passes the task's quality test.</figcaption></figure>
       <h3>Production agentic AI platform</h3>
-      <p class="meta">Fides Innova · in production · Python, LangGraph, MCP, AWS</p>
+      <p class="meta">Fides Innova · ran in production · Python, LangGraph, MCP, AWS</p>
       <p>I coded the agent layer of a platform for a regulated client's expert team. LangGraph workflows with human-approval checkpoints, MCP tools with strict schemas, a scoped identity per agent, audit logs, and known-answer evaluation gates that blocked a release when grounding or correctness dropped.</p>
       <p>A router I built cut model-serving cost by about 80% compared with sending every request to the largest model. After three months in production we handed it over with documentation and training, and the client kept using it.</p>
     </article>
 
     <article class="item">
-      <figure class="fig"><svg viewBox="0 0 460 120" role="img" aria-label="Drawing: a sensor device produces a reading and a proof; a chain of blocks records the program commitment.">
+      <figure class="fig"><svg viewBox="0 0 460 120" role="img" aria-label="Drawing: a loop from model answers to expert-reviewed grades to a reward model and back to the tuned model.">
+        <rect class="ln" x="10" y="40" width="86" height="40" rx="3"/><path class="ln" d="M96 60 H138"/>
+        <rect class="ln" x="138" y="40" width="86" height="40" rx="3"/><path class="thin" d="M150 52 h18 M150 60 h40 M150 68 h28"/><path class="ln" d="M224 60 H266"/>
+        <rect class="hatch" x="266" y="40" width="70" height="40" rx="3"/><path class="ln" d="M336 60 H378"/>
+        <rect class="ln" x="378" y="40" width="72" height="40" rx="3"/>
+        <path class="ln" d="M414 80 V104 H53 V80"/><path class="ln" d="M47 88 l6 -8 l6 8"/>
+        <text class="num" x="280" y="26">302</text><path class="lead" d="M296 30 v10"/>
+        <text class="lbl" x="10" y="30">ANSWERS</text><text class="lbl" x="138" y="30">GRADES</text><text class="lbl" x="378" y="30">PPO</text>
+      </svg><figcaption><b>FIG. 3</b> Expert-reviewed grades train a reward model (302) that tunes the model.</figcaption></figure>
+      <h3>Evaluation and RLHF loop</h3>
+      <p class="meta">Fides Innova · Llama 70B · PPO · reward model</p>
+      <p>I wrote the production prompts and tuned them against about 1,000 known-answer cases. An LLM judge graded the agent's answers, and the client's regulatory experts reviewed the grades.</p>
+      <p>I trained a reward model on those preferences and fine-tuned Llama 70B with PPO. The experts then checked the tuned model on held-out questions. The same cases scored Claude, OpenAI GPT models and self-hosted Llama for the router.</p>
+    </article>
+
+    <article class="item">
+      <figure class="fig"><svg viewBox="0 0 460 120" role="img" aria-label="Drawing: an agent calls tools only through a guarded boundary that checks identity and writes an audit log.">
+        <rect class="ln" x="10" y="36" width="90" height="48" rx="4"/><circle class="ln" cx="40" cy="60" r="10"/><circle class="ln" cx="72" cy="60" r="6"/>
+        <path class="ln" d="M100 60 H170"/>
+        <rect class="hatch" x="170" y="14" width="22" height="92"/>
+        <path class="ln" d="M192 60 H250"/>
+        <rect class="ln" x="250" y="12" width="80" height="26" rx="2"/><rect class="ln" x="250" y="47" width="80" height="26" rx="2"/><rect class="ln" x="250" y="82" width="80" height="26" rx="2"/>
+        <path class="ln" d="M330 95 H372"/><rect class="ln" x="372" y="80" width="78" height="30" rx="2"/><path class="thin" d="M382 91 h56 M382 99 h40"/>
+        <text class="num" x="196" y="10">402</text><path class="lead" d="M200 14 l-6 6"/>
+        <text class="lbl" x="10" y="104">AGENT</text><text class="lbl" x="372" y="74">AUDIT LOG</text>
+      </svg><figcaption><b>FIG. 4</b> Every tool call crosses a boundary (402) that checks the agent's identity and role.</figcaption></figure>
+      <h3>Securing the agents</h3>
+      <p class="meta">Fides Innova · AWS IAM, KMS, CloudTrail, GuardDuty</p>
+      <p>Each agent had its own scoped identity and role-based access, and MCP tools reached the client's business APIs with OAuth tokens. I set up the VPC, security groups and private endpoints, and PII was redacted with Amazon Comprehend before anything was indexed.</p>
+      <p>I red-teamed the platform by hand for prompt injection and data leakage, and I used Claude Code to review code for vulnerabilities, triage GuardDuty findings and analyze CloudTrail logs.</p>
+    </article>
+
+    <article class="item">
+<figure class="fig"><svg viewBox="0 0 460 120" role="img" aria-label="Drawing: a sensor device produces a reading and a proof; a chain of blocks records the program commitment.">
         <rect class="ln" x="10" y="30" width="96" height="66" rx="4"/><rect class="hatch" x="30" y="46" width="28" height="34"/><circle class="ln" cx="84" cy="63" r="9"/>
         <path class="ln" d="M106 63 H190"/><rect class="ln" x="190" y="48" width="38" height="30" rx="2"/><path class="thin" d="M198 58 h22 M198 66 h14"/>
         <path class="ln" d="M228 63 H270"/>
         <rect class="ln" x="270" y="40" width="46" height="46" rx="2"/><rect class="ln" x="336" y="40" width="46" height="46" rx="2"/><rect class="hatch" x="402" y="40" width="46" height="46" rx="2"/>
         <path class="ln" d="M316 63 h20 M382 63 h20"/>
-        <text class="num" x="196" y="30">302</text><path class="lead" d="M209 34 v12"/>
+        <text class="num" x="196" y="30">502</text><path class="lead" d="M209 34 v12"/>
         <text class="lbl" x="10" y="114">DEVICE</text><text class="lbl" x="270" y="114">COMMITMENT ON-CHAIN</text>
-      </svg><figcaption><b>FIG. 3</b> Each reading carries a proof (302) of the program that produced it.</figcaption></figure>
+      </svg><figcaption><b>FIG. 5</b> Each reading carries a proof (502) of the program that produced it.</figcaption></figure>
       <h3>zk-IoT</h3>
       <p class="meta">Fides Innova · in production · IEEE ICBC 2024</p>
       <p>I designed zk-IoT and led the team that took it from testnet to mainnet with an energy-sector client, to secure the data from its sensor fleet. A commitment to the device's program goes on a blockchain first. Each reading then comes with a zero-knowledge proof that the committed program produced it. It runs on ARM and RISC-V devices, with a web app and a mobile app for checking readings.</p>
@@ -213,64 +269,97 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
     </article>
 
     <article class="item">
-      <figure class="fig"><svg viewBox="0 0 460 120" role="img" aria-label="Drawing: two agents from different organizations exchange a message with a proof attached.">
+<figure class="fig"><svg viewBox="0 0 460 120" role="img" aria-label="Drawing: two agents from different organizations exchange a message with a proof attached.">
         <rect class="ln" x="10" y="26" width="110" height="74" rx="4"/><circle class="ln" cx="48" cy="63" r="14"/><circle class="ln" cx="86" cy="63" r="8"/>
         <rect class="ln" x="340" y="26" width="110" height="74" rx="4"/><circle class="ln" cx="378" cy="63" r="14"/><circle class="ln" cx="416" cy="63" r="8"/>
         <path class="ln" d="M120 63 H340"/><rect class="ln" x="206" y="46" width="48" height="34" rx="2"/><path class="thin" d="M214 56 h32 M214 64 h32 M214 72 h20"/>
         <line class="thin" x1="230" y1="8" x2="230" y2="40" stroke-dasharray="3 4"/><line class="thin" x1="230" y1="86" x2="230" y2="118" stroke-dasharray="3 4"/>
-        <text class="num" x="262" y="40">402</text><path class="lead" d="M260 44 l-8 6"/>
+        <text class="num" x="262" y="40">602</text><path class="lead" d="M260 44 l-8 6"/>
         <text class="lbl" x="10" y="116">ORG A</text><text class="lbl" x="340" y="116">ORG B</text>
-      </svg><figcaption><b>FIG. 4</b> An agent sends a proof (402) with its claim.</figcaption></figure>
+      </svg><figcaption><b>FIG. 6</b> An agent sends a proof (602) with its claim.</figcaption></figure>
       <h3>zk-A2A</h3>
-      <p class="meta">Independent research · 2026 · draft specification, paper under review</p>
-      <p>A draft profile for Google's Agent2Agent protocol. It lets an agent prove three things without revealing the data behind them: that it holds a valid credential, that it has a capability, and that a finished task followed a declared policy. In the reference code a proof checks in about 6 ms. The A2A project hasn't reviewed or adopted it.</p>
+      <p class="meta">Fides Innova · 2026 · draft specification, paper under review</p>
+      <p>A draft profile for Google's Agent2Agent protocol. It lets an agent prove that it holds a valid credential and that it has a capability, without revealing the data behind them. In the reference code a proof checks in about 6 ms. The A2A project hasn't reviewed or adopted it.</p>
       <p class="more"><a href="https://github.com/TheArchitect2000/zk-a2a">Specification and code</a></p>
     </article>
 
     <article class="item">
-      <figure class="fig"><svg viewBox="0 0 460 120" role="img" aria-label="Drawing: a database cylinder returns a query answer together with a proof.">
+<figure class="fig"><svg viewBox="0 0 460 120" role="img" aria-label="Drawing: a database cylinder returns a query answer together with a proof.">
         <path class="ln" d="M30 30 v60 a50 14 0 0 0 100 0 v-60"/><ellipse class="ln" cx="80" cy="30" rx="50" ry="14"/><path class="thin" d="M30 60 a50 14 0 0 0 100 0"/>
         <path class="ln" d="M130 46 H270"/><path class="ln" d="M262 40 l10 6 l-10 6"/><text class="lbl" x="146" y="38">WRITE → RECEIPT</text>
         <path class="ln" d="M270 82 H130"/><path class="ln" d="M138 76 l-10 6 l10 6"/><text class="lbl" x="146" y="104">ANSWER + PROOF</text>
         <rect class="ln" x="280" y="28" width="90" height="70" rx="4"/><path class="ln" d="M305 64 l12 12 l26 -28"/>
-        <text class="num" x="386" y="50">502</text><path class="lead" d="M384 46 l-14 4"/><text class="lbl" x="386" y="70">CLIENT</text>
-      </svg><figcaption><b>FIG. 5</b> The client checks each answer (502) without trusting the node.</figcaption></figure>
+        <text class="num" x="386" y="50">702</text><path class="lead" d="M384 46 l-14 4"/><text class="lbl" x="386" y="70">CLIENT</text>
+      </svg><figcaption><b>FIG. 7</b> The client checks each answer (702) without trusting the node.</figcaption></figure>
       <h3>zk-Database</h3>
       <p class="meta">PlayFi · deployed · ACM ICBTA 2024</p>
-      <p>As solutions architect at PlayFi, I researched, designed and built a module that adds zero-knowledge proofs to a database. Every write gets a receipt, and supported read queries come with a proof that the answer matches the committed state. It ran in the blockchain storage nodes of PlayFi's decentralized gaming network.</p>
+      <p>As solutions architect at PlayFi, I researched, designed and developed a module that adds zero-knowledge proofs to a database. Every write gets a receipt, and supported read queries come with a proof that the answer matches the committed state. It ran in the blockchain storage nodes of PlayFi's decentralized gaming network.</p>
       <p class="more"><a href="https://github.com/TheArchitect2000/zkDatabase">Code</a></p>
     </article>
   </div>
+</div></section>
+
+<section class="band" id="scale"><div class="wrap">
+  <div class="head"><p class="kicker">Security architecture</p><div><h2>Security at enterprise scale</h2>
+    <p>Before AI, I spent eight years designing and running security for critical infrastructure, retail, gaming and healthcare. I briefed the CIO at Best Buy and the CISO at BC Hydro, and I trained each client's team and handed over the documentation.</p></div></div>
+  <div class="cases">
+    <div class="case"><b>30</b><span class="unit">power plants</span><h3>BC Hydro, with TELUS</h3><p>Replaced the security systems across BC Hydro's power plants, wrote its security roadmap, and worked on the security workstream of the $930M smart-metering program. I handled Severity 1 incidents as SOC Lead.</p></div>
+    <div class="case"><b>200</b><span class="unit">stores</span><h3>Best Buy Canada</h3><p>Network security remediation across 200 stores and a data-centre security design and migration that kept systems running. When card-payment auditors pushed to stop card processing, I ran the migration projects and finished on time.</p></div>
+    <div class="case"><b>80</b><span class="unit">casinos</span><h3>Great Canadian Gaming</h3><p>Designed and installed the Palo Alto firewall system, managed with Panorama, across 80 casinos in Canada.</p></div>
+    <div class="case"><b>Health</b><span class="unit">PHSA and UBC MedIT</span><h3>Healthcare</h3><p>Data-centre security and the VPN servers at UBC MedIT, and security architecture for PHSA. Severity 1 incidents handled at UBC MedIT.</p></div>
+    <div class="case"><b>SOC</b><span class="unit">TELUS 2011 – 2015</span><h3>Security operations</h3><p>Led a TELUS security operations team. Detection-rule tuning in ArcSight, CVE tracking with nCircle and AppScan, network segmentation on every project. I took over a Powerex project after an outage and finished it.</p></div>
+    <div class="case"><b>3</b><span class="unit">security patents</span><h3>Huawei Canada</h3><p>Anomaly detection for data-centre networks, one-time identifiers for 5G cores, and a zero-knowledge authentication protocol against DDoS at the edge.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="leadership"><div class="wrap">
+  <div class="head"><p class="kicker">Leadership</p><div><h2>How I lead</h2>
+    <p>I've built and led research and engineering teams at Huawei Canada, the Cardano Foundation, Metis and Fides Innova. I still write code, and I take ideas from a paper to a system that runs.</p></div></div>
+  <div class="cases">
+    <div class="case"><b>5</b><span class="unit">countries</span><h3>Distributed teams</h3><p>I've hired and led teams across Switzerland, Germany, Ireland, Brazil and Canada. I run hiring, reviews and promotions, and I mentor engineers and researchers, including coaching researchers into production engineering.</p></div>
+    <div class="case"><b>3</b><span class="unit">research ideas taken to production</span><h3>From paper to running system</h3><p>KnowMe went from a Huawei patent to a module in the data-centre network controller. ZKM went from research methods to production at Metis. zk-IoT went from a paper to mainnet with an energy-sector client.</p></div>
+    <div class="case"><b>Budget</b><span class="unit">and roadmap</span><h3>Owning the plan</h3><p>I've owned budgets and written roadmaps at Fides Innova and the Cardano Foundation. I pitched the Cardano Academy plan to the CEO and VPs, who approved the budget, and structured a €500,000 research grant to the University of Zurich.</p></div>
+    <div class="case"><b>200</b><span class="unit">exchanges</span><h3>Ecosystem work</h3><p>At the Cardano Foundation I led the team's work with 200 exchanges, and set up blockchain summer schools at UBC and at the University of Zurich.</p></div>
+    <div class="case"><b>CIO</b><span class="unit">and CISO briefings</span><h3>Executives and clients</h3><p>I've briefed the CIO at Best Buy and the CISO at BC Hydro, trained client teams at every handover, and took over two client projects that were in trouble and finished them.</p></div>
+    <div class="case"><b>Talks</b><span class="unit">industry and research</span><h3>Presenting the work</h3><p>I presented zk-IoT to the Renault research center in South Korea and Siemens USA, presented Routecoin at an IoT and blockchain conference in Silicon Valley, and present my papers at research conferences.</p></div>
+  </div>
+  <p class="note">My full work history is on <a href="https://www.linkedin.com/in/rramezan/">LinkedIn</a>.</p>
 </div></section>
 
 <section class="band" id="patents"><div class="wrap">
   <div class="head"><p class="kicker">Patents</p><div><h2>Four patents in security and AI</h2></div></div>
   <div class="rows">
     <div class="row"><span class="k">Huawei Canada</span><div><h3>KnowMe</h3><p>Reinforcement learning that detects anomalies in how data-centre network resources are used. It ran in Huawei data centers as a module of the network controller.</p></div><a class="r" href="https://patents.google.com/patent/US11902110B2">US11902110B2</a></div>
-    <div class="row"><span class="k">Huawei Canada</span><div><h3>OTI</h3><p>One-time identifiers that keep an observer from linking a subscriber's sessions in a 5G core network.</p></div><a class="r" href="https://patents.google.com/patent/US12581446B2">US12581446B2</a></div>
+    <div class="row"><span class="k">Huawei Canada</span><div><h3>OTI</h3><p>One-time identifiers that keep a subscriber's permanent identity away from most parts of a 5G core network, so a compromised component can't leak it.</p></div><a class="r" href="https://patents.google.com/patent/US12581446B2">US12581446B2</a></div>
     <div class="row"><span class="k">Huawei Canada</span><div><h3>EAP-ZKP</h3><p>An authentication protocol based on zero-knowledge proofs, designed to stop DDoS attacks at the edge of beyond-5G networks.</p></div><a class="r" href="https://patents.google.com/patent/US20240171402A1">US20240171402A1</a></div>
     <div class="row"><span class="k">Fides Innova</span><div><h3>zk-IoT</h3><p>Proofs that a committed program produced a device's output.</p></div><span class="r">Provisional patent</span></div>
   </div>
 </div></section>
 
-<section class="band" id="experience"><div class="wrap">
-  <div class="head"><p class="kicker">Experience</p><div><h2>Experience</h2>
-    <p>I've hired and led research and engineering teams at Huawei Canada, the Cardano Foundation, Metis and Fides Innova. Some of those teams worked across Switzerland, Germany and Ireland, others across Brazil and Toronto.</p></div></div>
-  <div class="rows">
-    <div class="row"><span class="k">2024 – Present</span><div><h3>Head of AI Engineering — Agentic AI &amp; Security</h3><p>Fides Innova. I lead engineering and write the agent code.</p></div><span></span></div>
-    <div class="row"><span class="k">2024</span><div><h3>Solutions Architect</h3><p>PlayFi. Designed and built zk-Database.</p></div><span></span></div>
-    <div class="row"><span class="k">2023</span><div><h3>Team Lead</h3><p>Metis. Hired the team and took ZKM, a zkVM, from research methods to production. Wrote the ZKM white paper.</p></div><span></span></div>
-    <div class="row"><span class="k">2022 – 2023</span><div><h3>Research and Education Lead</h3><p>Cardano Foundation. Led the research, education and backend engineering teams and owned the budget.</p></div><span></span></div>
-    <div class="row"><span class="k">2019 – 2022</span><div><h3>Research Scientist — Team Lead</h3><p>Huawei Canada. Security and machine learning research for data centres and 5G networks; three patents.</p></div><span></span></div>
-    <div class="row"><span class="k">2017 – 2018</span><div><h3>Co-Founder &amp; CTO</h3><p>Routecoin. A blockchain Wi-Fi router with Ethereum settlement.</p></div><span></span></div>
-    <div class="row"><span class="k">2015 – 2019</span><div><h3>Security Architect — Independent Consultant</h3><p>Clients: Best Buy (network security for 200 stores and a data-centre security migration), Great Canadian Gaming (security for 80 casinos), PHSA and UBC.</p></div><span></span></div>
-    <div class="row"><span class="k">2011 – 2015</span><div><h3>Senior IT Security Consultant — SOC Lead</h3><p>TELUS. Led the security replacement across BC Hydro power plants.</p></div><span></span></div>
-    <div class="row"><span class="k">2011</span><div><h3>Network Consultant</h3><p>AT&amp;T.</p></div><span></span></div>
+<section class="band" id="teaching"><div class="wrap">
+  <div class="head"><p class="kicker">Teaching</p><div><h2>Teaching and public courses</h2>
+    <p>I've taught at four universities and publish free courses with code on YouTube and GitHub. This fall at Cal State San Marcos I taught three courses, four sections and 126 students.</p></div></div>
+  <div class="two">
+    <div><h3>Universities</h3><ul>
+      <li>California State University San Marcos<span>Lecturer · 2026 – Present · cloud computing, data science, operating systems, agentic AI programming</span></li>
+      <li>University Canada West<span>Assistant Professor · 2025 – 2026 · agentic AI and LLMs, business analytics, management information systems, information security · designed graduate courses</span></li>
+      <li>Fairleigh Dickinson University, Vancouver<span>Adjunct Professor · 2024 – 2026 · information security, cybersecurity, network security, operating systems, Web3 programming</span></li>
+      <li>UBC Blockchain Summer School<span>Instructor</span></li>
+      <li>University of Wyoming<span>External Ph.D. Advisor (invited) · 2025 – Present · edge AI and DePIN privacy</span></li>
+    </ul></div>
+    <div><h3>Public courses</h3><ul>
+      <li><a href="https://github.com/TheArchitect2000/Agentic-AI-Programming">Agentic AI Programming</a><span>Five lectures with code, from a single agent to a team of agents on AWS</span></li>
+      <li><a href="https://www.youtube.com/watch?v=VnmYgcs69Is">Build an AI Agent on AWS</a><span>Bedrock, Lambda, DynamoDB and AgentCore</span></li>
+      <li><a href="https://www.youtube.com/watch?v=1a6KjvqMS8Y">Fine-tuning BiomedBERT on Amazon SageMaker AI</a><span>Video, code and slides</span></li>
+      <li><a href="https://www.youtube.com/playlist?list=PLfDAFuuOdPbVeDZuo1B4cM6_0sFiTViaV">MLOps, end to end</a><span>MLflow, Airflow, Grafana</span></li>
+      <li><a href="https://www.youtube.com/playlist?list=PLfDAFuuOdPbX3xRi2eiF9zsukcjrbNLRp">Zero-Knowledge Proof Programming</a><span>Circom, Halo2, ZoKrates</span></li>
+    </ul></div>
   </div>
 </div></section>
 
 <section class="band" id="research"><div class="wrap">
-  <div class="head"><p class="kicker">Research</p><div><h2>Published and under review</h2></div></div>
+  <div class="head"><p class="kicker">Research</p><div><h2>Published and under review</h2>
+    <p>Ph.D. in Electrical and Computer Engineering, UBC. Technical Program Committee, IEEE ICBC 2027.</p></div></div>
   <div class="stats">
     <div class="stat"><b>12</b><span>peer-reviewed papers</span></div>
     <div class="stat"><b>340</b><span>citations</span></div>
@@ -282,36 +371,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
     <div class="row"><span class="k">IEEE Blockchain 2023</span><div><h3>MACS: A multi-asset coin selection algorithm for UTXO-based blockchains</h3></div><span></span></div>
     <div class="row"><span class="k">IEEE 5G World Forum 2021</span><div><h3>EAP-ZKP: A zero-knowledge proof based authentication protocol to prevent DDoS attacks at the edge in beyond 5G</h3></div><span></span></div>
     <div class="row"><span class="k">IEEE Trans. Industrial Informatics 2020</span><div><h3>Analysis of proof-of-work-based blockchains under an adaptive double-spend attack</h3></div><span></span></div>
+    <div class="row"><span class="k">WCMC 2018</span><div><h3>A Blockchain-Based Contractual Routing Protocol for the IoT Using Smart Contracts</h3><p>My most-cited paper.</p></div><span></span></div>
     <div class="row"><span class="k">Under review</span><div><h3>zk-A2A: Privacy-Preserving Verifiable Evidence for Multi-Agent Decisions</h3><p>Also under review: ADAM: Agentic Decentralized Autonomous Machines · Wise AI: Governing Sustainable Knowledge Creation in LLM Agents</p></div><span></span></div>
   </div>
   <p class="note">Counts from Google Scholar, November 2026. <a href="https://scholar.google.com/citations?user=ifo_BCIAAAAJ">Full list</a></p>
 </div></section>
 
-<section class="band" id="teaching"><div class="wrap">
-  <div class="head"><p class="kicker">Teaching</p><div><h2>Teaching</h2></div></div>
-  <div class="two">
-    <div><h3>Universities</h3><ul>
-      <li>California State University San Marcos<span>Lecturer · 2026 – Present · cloud computing, data science, operating systems, agentic AI programming</span></li>
-      <li>University Canada West<span>Assistant Professor · 2025 – 2026</span></li>
-      <li>Fairleigh Dickinson University, Vancouver<span>Adjunct Professor · 2024 – 2026 · information and network security, operating systems</span></li>
-      <li>UBC Blockchain Summer School<span>Instructor</span></li>
-    </ul></div>
-    <div><h3>Public courses</h3><ul>
-      <li><a href="https://github.com/TheArchitect2000/Agentic-AI-Programming">Agentic AI Programming</a><span>Five lectures with code, from a single agent to a team of agents on AWS</span></li>
-      <li><a href="https://www.youtube.com/watch?v=1a6KjvqMS8Y">Fine-tuning BiomedBERT on Amazon SageMaker AI</a><span>Video, code and slides</span></li>
-      <li><a href="https://www.youtube.com/playlist?list=PLfDAFuuOdPbX3xRi2eiF9zsukcjrbNLRp">Zero-Knowledge Proof Programming</a><span>Circom, Halo2, ZoKrates</span></li>
-      <li><a href="https://www.youtube.com/playlist?list=PLfDAFuuOdPbVeDZuo1B4cM6_0sFiTViaV">MLOps, end to end</a><span>MLflow, Airflow, Grafana</span></li>
-    </ul></div>
-  </div>
-</div></section>
-
 <section class="band" id="contact"><div class="wrap">
   <div class="head"><p class="kicker">Contact</p><div><h2>Contact</h2>
-    <p>LinkedIn is the best way to reach me. I&rsquo;m interested in Staff and Principal AI engineering, AI security architecture and forward-deployed AI roles. I'm based in San Diego and Vancouver.</p></div></div>
+    <p>The best way to reach me is LinkedIn. I&rsquo;m interested in Staff and Principal AI engineering, AI security architecture, forward-deployed AI and engineering leadership roles. I'm based in San Diego and Vancouver.</p></div></div>
   <div class="links">
     <a href="https://www.linkedin.com/in/rramezan/">Message me on LinkedIn</a>
     <a href="https://github.com/TheArchitect2000">GitHub</a>
     <a href="https://scholar.google.com/citations?user=ifo_BCIAAAAJ">Google Scholar</a>
+    <a href="https://www.youtube.com/@TheArchitectTraining/playlists">YouTube</a>
   </div>
 </div></section>
 </main>
