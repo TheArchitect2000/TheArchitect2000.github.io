@@ -230,7 +230,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
         <text class="num" x="280" y="26">302</text><path class="lead" d="M296 30 v10"/>
         <text class="lbl" x="10" y="30">ANSWERS</text><text class="lbl" x="138" y="30">GRADES</text><text class="lbl" x="378" y="30">PPO</text>
       </svg><figcaption><b>FIG. 3</b> Expert-reviewed grades train a reward model (302) that tunes the model.</figcaption></figure>
-      <h3>PharmaDrugFormulation: evaluation and RLHF</h3>
+      <h3>Evaluation and RLHF for the drug-formulation platform</h3>
       <p class="meta">Fides Innova · Llama 70B · PPO with LoRA · reward model</p>
       <p>I wrote the production prompts and tuned them against about 1,000 known-answer cases. An LLM judge graded the agent's answers, and the client's regulatory experts reviewed the grades.</p>
       <p>I trained a reward model on those preferences and fine-tuned Llama 70B with PPO and LoRA. On held-out questions checked by the experts, the tuned model beat the base model. The same cases scored Claude, OpenAI GPT models and self-hosted Llama for the router.</p>
@@ -247,7 +247,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
         <text class="num" x="196" y="10">402</text><path class="lead" d="M200 14 l-6 6"/>
         <text class="lbl" x="10" y="104">AGENT</text><text class="lbl" x="372" y="74">AUDIT LOG</text>
       </svg><figcaption><b>FIG. 4</b> Every tool call crosses a boundary (402) that checks the agent's identity and role.</figcaption></figure>
-      <h3>PharmaDrugFormulation: governance layer</h3>
+      <h3>Governance and security layer for the drug-formulation platform</h3>
       <p class="meta">Fides Innova · AWS IAM, KMS, CloudTrail, GuardDuty</p>
       <p>Each agent had its own scoped identity and role-based access, and MCP tools reached the client's business APIs with OAuth tokens. I set up the VPC, security groups and private endpoints, and PII was redacted with Amazon Comprehend before anything was indexed.</p>
       <p>I red-teamed the platform by hand for prompt injection and data leakage, and I used Claude Code to review code for vulnerabilities, triage GuardDuty findings and analyze CloudTrail logs.</p>
