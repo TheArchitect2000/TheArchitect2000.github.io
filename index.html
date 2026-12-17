@@ -64,6 +64,7 @@ h1{font:800 clamp(2.3rem,5.2vw,4rem)/1.02 var(--display);letter-spacing:-.035em;
 section.band{padding:clamp(52px,7vw,88px) 0;border-bottom:1px solid var(--rule)}
 .head{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;margin-bottom:clamp(26px,3.5vw,40px)}
 .head .kicker{padding-top:.55em}
+h3{overflow-wrap:anywhere}
 h2{font:800 clamp(1.6rem,3vw,2.2rem)/1.1 var(--display);letter-spacing:-.025em}
 .head p{color:var(--graphite);margin-top:.6em;max-width:40em}
 @media (max-width:760px){.head{grid-template-columns:1fr;gap:6px}}
@@ -200,7 +201,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
   <div class="head">
     <p class="kicker">Selected work</p>
     <div><h2>Systems I built</h2>
-      <p>My recent production AI work, and the zero-knowledge systems behind my patents and papers. Each one was deployed or has public code.</p></div>
+      <p>Selected systems I've built, patented or published, and the research I'm running now.</p></div>
   </div>
   <div class="work">
 
@@ -213,10 +214,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
         <text class="num" x="150" y="20">202</text><path class="lead" d="M170 24 v6"/>
         <text class="lbl" x="10" y="100">REQUEST</text>
       </svg><figcaption><b>FIG. 2</b> Router (202) picks the cheapest model that passes the task's quality test.</figcaption></figure>
-      <h3>Production agentic AI platform</h3>
-      <p class="meta">Fides Innova · ran in production · Python, LangGraph, MCP, AWS</p>
-      <p>I coded the agent layer of a platform for a regulated client's expert team. LangGraph workflows with human-approval checkpoints, MCP tools with strict schemas, a scoped identity per agent, audit logs, and known-answer evaluation gates that blocked a release when grounding or correctness dropped.</p>
-      <p>A router I built cut model-serving cost by about 80% compared with sending every request to the largest model. After three months in production we handed it over with documentation and training, and the client kept using it.</p>
+      <h3>PharmaDrugFormulation</h3>
+      <p class="meta">Fides Innova · agentic AI platform · Python, LangGraph, MCP, Bedrock AgentCore, AWS</p>
+      <p>An agentic AI platform for drug-formulation research. A research firm and an online pharmacy company use it for their formulation projects. I designed it and coded the agent layer: LangGraph workflows with human-approval checkpoints, MCP tools with strict schemas, a scoped identity per agent, audit logs, and known-answer evaluation gates that blocked a release when grounding or correctness dropped.</p>
+      <p>Its model-routing gateway, which I built, cut model-serving cost by about 80% compared with sending every request to the largest model. The online pharmacy ran it in production for three months, then we handed it over with documentation and training, and they kept using it.</p>
     </article>
 
     <article class="item">
@@ -229,10 +230,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
         <text class="num" x="280" y="26">302</text><path class="lead" d="M296 30 v10"/>
         <text class="lbl" x="10" y="30">ANSWERS</text><text class="lbl" x="138" y="30">GRADES</text><text class="lbl" x="378" y="30">PPO</text>
       </svg><figcaption><b>FIG. 3</b> Expert-reviewed grades train a reward model (302) that tunes the model.</figcaption></figure>
-      <h3>Evaluation and RLHF loop</h3>
-      <p class="meta">Fides Innova · Llama 70B · PPO · reward model</p>
+      <h3>PharmaDrugFormulation: evaluation and RLHF</h3>
+      <p class="meta">Fides Innova · Llama 70B · PPO with LoRA · reward model</p>
       <p>I wrote the production prompts and tuned them against about 1,000 known-answer cases. An LLM judge graded the agent's answers, and the client's regulatory experts reviewed the grades.</p>
-      <p>I trained a reward model on those preferences and fine-tuned Llama 70B with PPO. The experts then checked the tuned model on held-out questions. The same cases scored Claude, OpenAI GPT models and self-hosted Llama for the router.</p>
+      <p>I trained a reward model on those preferences and fine-tuned Llama 70B with PPO and LoRA. On held-out questions checked by the experts, the tuned model beat the base model. The same cases scored Claude, OpenAI GPT models and self-hosted Llama for the router.</p>
     </article>
 
     <article class="item">
@@ -246,7 +247,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
         <text class="num" x="196" y="10">402</text><path class="lead" d="M200 14 l-6 6"/>
         <text class="lbl" x="10" y="104">AGENT</text><text class="lbl" x="372" y="74">AUDIT LOG</text>
       </svg><figcaption><b>FIG. 4</b> Every tool call crosses a boundary (402) that checks the agent's identity and role.</figcaption></figure>
-      <h3>Securing the agents</h3>
+      <h3>PharmaDrugFormulation: governance layer</h3>
       <p class="meta">Fides Innova · AWS IAM, KMS, CloudTrail, GuardDuty</p>
       <p>Each agent had its own scoped identity and role-based access, and MCP tools reached the client's business APIs with OAuth tokens. I set up the VPC, security groups and private endpoints, and PII was redacted with Amazon Comprehend before anything was indexed.</p>
       <p>I red-teamed the platform by hand for prompt injection and data leakage, and I used Claude Code to review code for vulnerabilities, triage GuardDuty findings and analyze CloudTrail logs.</p>
@@ -263,8 +264,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
         <text class="lbl" x="10" y="114">DEVICE</text><text class="lbl" x="270" y="114">COMMITMENT ON-CHAIN</text>
       </svg><figcaption><b>FIG. 5</b> Each reading carries a proof (502) of the program that produced it.</figcaption></figure>
       <h3>zk-IoT</h3>
-      <p class="meta">Fides Innova · in production · IEEE ICBC 2024</p>
-      <p>I designed zk-IoT and led the team that took it from testnet to mainnet with an energy-sector client, to secure the data from its sensor fleet. A commitment to the device's program goes on a blockchain first. Each reading then comes with a zero-knowledge proof that the committed program produced it. It runs on ARM and RISC-V devices, with a web app and a mobile app for checking readings.</p>
+      <p class="meta">Fides Innova · in production · IEEE ICBC 2024 · provisional patent</p>
+      <p>I designed zk-IoT, a system that proves device readings came from approved software, and led the team that took it from testnet to mainnet. It is used in several decentralized systems, including MotionCertified and EnergyWise of AEGIS Alliance, and the University of Wyoming uses it as a research platform for oil-and-gas work. A commitment to the device's program goes on a blockchain first. Each reading then comes with a zero-knowledge proof that the committed program produced it. It runs on ARM and RISC-V devices, with a web app and a mobile app for checking readings.</p>
       <p class="more"><a href="https://github.com/TheArchitect2000/zk-IoT-Verifiable-Computing">Code</a></p>
     </article>
 
@@ -278,7 +279,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
         <text class="lbl" x="10" y="116">ORG A</text><text class="lbl" x="340" y="116">ORG B</text>
       </svg><figcaption><b>FIG. 6</b> An agent sends a proof (602) with its claim.</figcaption></figure>
       <h3>zk-A2A</h3>
-      <p class="meta">Fides Innova · 2026 · draft specification, paper under review</p>
+      <p class="meta">Fides Innova · 2026 · open source (Apache-2.0) · paper under review</p>
       <p>A draft profile for Google's Agent2Agent protocol. It lets an agent prove that it holds a valid credential and that it has a capability, without revealing the data behind them. In the reference code a proof checks in about 6 ms. The A2A project hasn't reviewed or adopted it.</p>
       <p class="more"><a href="https://github.com/TheArchitect2000/zk-a2a">Specification and code</a></p>
     </article>
@@ -293,9 +294,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
       </svg><figcaption><b>FIG. 7</b> The client checks each answer (702) without trusting the node.</figcaption></figure>
       <h3>zk-Database</h3>
       <p class="meta">PlayFi · deployed · ACM ICBTA 2024</p>
-      <p>As solutions architect at PlayFi, I researched, designed and developed a module that adds zero-knowledge proofs to a database. Every write gets a receipt, and supported read queries come with a proof that the answer matches the committed state. It ran in the blockchain storage nodes of PlayFi's decentralized gaming network.</p>
+      <p>As solutions architect at PlayFi, I researched, designed and developed a module that adds zero-knowledge proofs to a database. Every write gets a receipt, and supported read queries come with a proof that the answer matches the committed state. It ran in the blockchain storage nodes of PlayFi's decentralized gaming network, which has thousands of users.</p>
       <p class="more"><a href="https://github.com/TheArchitect2000/zkDatabase">Code</a></p>
     </article>
+  </div>
+  <div class="rows" style="margin-top:40px">
+    <div class="row"><span class="k">Metis</span><div><h3>ZKM</h3><p>A zero-knowledge virtual machine for verifiable computing. I wrote its white paper and roadmap and led its move from research to production.</p></div><span class="r">zkVM</span></div>
+    <div class="row"><span class="k">Cardano Foundation</span><div><h3>MACS</h3><p>A multi-asset coin selection algorithm for UTXO-based blockchains.</p></div><span class="r">IEEE Blockchain 2023</span></div>
+    <div class="row"><span class="k">Cardano Foundation</span><div><h3>Cardano Academy</h3><p>The Foundation's blockchain education and certification program. I pitched the plan to the CEO and VPs, who approved the budget, and set it up.</p></div><span class="r">Education</span></div>
+    <div class="row"><span class="k">Research</span><div><h3>Wise AI</h3><p>Research on LLM agents that learn from their own outputs. Without grounding, correctness fell from 86% to 3% over ten generations.</p></div><span class="r">Paper under review</span></div>
+    <div class="row"><span class="k">Research</span><div><h3>ADAM</h3><p>Agentic Decentralized Autonomous Machines: AI agents on edge machines in decentralized networks, with the University of Wyoming.</p></div><span class="r">Paper under review</span></div>
+    <div class="row"><span class="k">Cal State San Marcos</span><div><h3>AI Agent on AWS</h3><p>A public reference build on Amazon Bedrock AgentCore and Lambda, published on GitHub and YouTube for my cloud computing course.</p></div><span class="r">Public code</span></div>
   </div>
 </div></section>
 
@@ -304,7 +313,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
     <p>Before AI, I spent eight years designing and running security for critical infrastructure, retail, gaming and healthcare. I briefed the CIO at Best Buy and the CISO at BC Hydro, and I trained each client's team and handed over the documentation.</p></div></div>
   <div class="cases">
     <div class="case"><b>30</b><span class="unit">power plants</span><h3>BC Hydro, with TELUS</h3><p>Replaced the security systems across BC Hydro's power plants, wrote its security roadmap, and worked on the security workstream of the $930M smart-metering program. I handled Severity 1 incidents as SOC Lead.</p></div>
-    <div class="case"><b>200</b><span class="unit">stores</span><h3>Best Buy Canada</h3><p>Network security remediation across 200 stores and a data-centre security design and migration that kept systems running. When card-payment auditors pushed to stop card processing, I ran the migration projects and finished on time.</p></div>
+    <div class="case"><b>200</b><span class="unit">stores</span><h3>Best Buy Canada</h3><p>Network security remediation across 200 stores and a data-centre security design and migration that kept systems running. Auditors were close to stopping card processing. I ran the migration projects and finished on time, and the work satisfied the PCI auditors' report.</p></div>
     <div class="case"><b>80</b><span class="unit">casinos</span><h3>Great Canadian Gaming</h3><p>Designed and installed the Palo Alto firewall system, managed with Panorama, across 80 casinos in Canada.</p></div>
     <div class="case"><b>Health</b><span class="unit">PHSA and UBC MedIT</span><h3>Healthcare</h3><p>Data-centre security and the VPN servers at UBC MedIT, and security architecture for PHSA. Severity 1 incidents handled at UBC MedIT.</p></div>
     <div class="case"><b>SOC</b><span class="unit">TELUS 2011 – 2015</span><h3>Security operations</h3><p>Led a TELUS security operations team. Detection-rule tuning in ArcSight, CVE tracking with nCircle and AppScan, network segmentation on every project. I took over a Powerex project after an outage and finished it.</p></div>
@@ -318,7 +327,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
     <p>I've built and led research and engineering teams at Huawei Canada, the Cardano Foundation, Metis and Fides Innova. I still write code, and I take ideas from a paper to a system that runs.</p></div></div>
   <div class="cases">
     <div class="case"><b>5</b><span class="unit">countries</span><h3>Distributed teams</h3><p>I've hired and led teams across Switzerland, Germany, Ireland, Brazil and Canada. I run hiring, reviews and promotions, and I mentor engineers and researchers, including coaching researchers into production engineering.</p></div>
-    <div class="case"><b>3</b><span class="unit">research ideas taken to production</span><h3>From paper to running system</h3><p>KnowMe went from a Huawei patent to a module in the data-centre network controller. ZKM went from research methods to production at Metis. zk-IoT went from a paper to mainnet with an energy-sector client.</p></div>
+    <div class="case"><b>3</b><span class="unit">research ideas taken to production</span><h3>From paper to running system</h3><p>KnowMe went from a Huawei patent to a module in the data-centre network controller. ZKM went from research methods to production at Metis. zk-IoT went from a paper to mainnet and into AEGIS Alliance's MotionCertified and EnergyWise.</p></div>
     <div class="case"><b>Budget</b><span class="unit">and roadmap</span><h3>Owning the plan</h3><p>I've owned budgets and written roadmaps at Fides Innova and the Cardano Foundation. I pitched the Cardano Academy plan to the CEO and VPs, who approved the budget, and structured a €500,000 research grant to the University of Zurich.</p></div>
     <div class="case"><b>200</b><span class="unit">exchanges</span><h3>Ecosystem work</h3><p>At the Cardano Foundation I led the team's work with 200 exchanges, and set up blockchain summer schools at UBC and at the University of Zurich.</p></div>
     <div class="case"><b>CIO</b><span class="unit">and CISO briefings</span><h3>Executives and clients</h3><p>I've briefed the CIO at Best Buy and the CISO at BC Hydro, trained client teams at every handover, and took over two client projects that were in trouble and finished them.</p></div>
@@ -373,7 +382,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
     <div class="row"><span class="k">IEEE 5G World Forum 2021</span><div><h3>EAP-ZKP: A zero-knowledge proof based authentication protocol to prevent DDoS attacks at the edge in beyond 5G</h3></div><span></span></div>
     <div class="row"><span class="k">IEEE Trans. Industrial Informatics 2020</span><div><h3>Analysis of proof-of-work-based blockchains under an adaptive double-spend attack</h3></div><span></span></div>
     <div class="row"><span class="k">WCMC 2018</span><div><h3>A Blockchain-Based Contractual Routing Protocol for the IoT Using Smart Contracts</h3><p>My most-cited paper.</p></div><span></span></div>
-    <div class="row"><span class="k">Under review</span><div><h3>zk-A2A: Privacy-Preserving Verifiable Evidence for Multi-Agent Decisions</h3><p>Also under review: ADAM: Agentic Decentralized Autonomous Machines · Wise AI: Governing Sustainable Knowledge Creation in LLM Agents</p></div><span></span></div>
+    <div class="row"><span class="k">Under review</span><div><h3>zk-A2A: Zero-Knowledge Proof-Carrying Messages for Untrusted Agent2Agent (A2A) Collaboration</h3><p>Also under review: ADAM: Agentic Decentralized Autonomous Machines · Wise AI: Governing Sustainable Knowledge Creation in LLM Agents</p></div><span></span></div>
   </div>
   <p class="note">Counts from Google Scholar, November 2026. <a href="https://scholar.google.com/citations?user=ifo_BCIAAAAJ">Full list</a></p>
 </div></section>
