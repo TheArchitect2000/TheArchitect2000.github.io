@@ -1,0 +1,39 @@
+/* "Ask about my work" widget (assistant.js), drawn to match the page: ink, pen blue, square corners. */
+.fa{--navy:#121417;--navy-2:#2A2E35;--sapphire:#2540C4;--sky:#9DB0FF;--gold:#2540C4;--gold-ink:#FFFFFF;--ink:#121417;--ink-2:#555B66;--line:#D9DCE0;--paper:#FCFCFB;--sand:#EEF0F2;--on-navy:#FCFCFB;--on-navy-2:#C4C8CF;--font:'Schibsted Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--r-sm:0;--r-md:0;--r-pill:0;--shadow:0 12px 32px rgba(18,20,23,.14)}
+.fa{position:fixed;right:max(16px,2vw);bottom:max(16px,2vw);z-index:60;font-family:var(--font)}
+.fa-open{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px 0 16px;border:0;border-radius:var(--r-pill);background:var(--navy);color:#fff;font:600 15px/1 var(--font);box-shadow:var(--shadow);cursor:pointer}
+.fa-open svg{width:20px;height:20px;color:var(--sky)}
+.fa-open:hover{background:var(--navy-2)}
+.fa-open:focus-visible{outline:2px solid var(--sapphire);outline-offset:3px}
+.fa.is-open .fa-open{display:none}
+.fa-panel{position:absolute;right:0;bottom:0;width:min(400px,calc(100vw - 32px));height:min(600px,calc(100vh - 32px));display:flex;flex-direction:column;background:var(--paper);border-radius:var(--r-md);box-shadow:var(--shadow);overflow:hidden}
+.fa-panel[hidden]{display:none}
+.fa-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 12px 14px 18px;background:var(--navy);color:var(--on-navy)}
+.fa-head h2{margin:0;font-size:16px;font-weight:700;color:#fff}
+.fa-head p{margin:2px 0 0;font-size:13px;color:var(--on-navy-2)}
+.fa-x{width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:var(--r-sm);background:transparent;color:#fff;cursor:pointer}
+.fa-x svg{width:20px;height:20px}.fa-x:hover{background:var(--navy-2)}.fa-x:focus-visible{outline:2px solid var(--sky);outline-offset:-2px}
+.fa-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:12px;background:var(--sand)}
+.fa-msg{max-width:88%;padding:10px 14px;border-radius:var(--r-md);font-family:'Literata',Georgia,serif;font-size:15px;line-height:1.5;color:var(--ink);overflow-wrap:anywhere}
+.fa-msg p{margin:0}.fa-msg p+p,.fa-msg p+ul,.fa-msg ul+p{margin-top:8px}
+.fa-msg ul{margin:0;padding-left:18px}
+.fa-msg code{font-family:var(--mono);font-size:13px}
+.fa-msg a{color:var(--sapphire)}
+.fa-msg--user{align-self:flex-end;background:var(--sapphire);color:#fff}
+.fa-msg--assistant{align-self:flex-start;background:var(--paper);border:1px solid var(--line)}
+.fa-msg--note{border-left:3px solid var(--gold)}
+.fa-wait{color:var(--ink-2)}
+.fa-wait span{animation:fa-dot 1.2s infinite}.fa-wait span:nth-child(2){animation-delay:.2s}.fa-wait span:nth-child(3){animation-delay:.4s}
+@keyframes fa-dot{0%,60%,100%{opacity:.2}30%{opacity:1}}
+.fa-starters p{margin:0 0 10px;font-size:15px;color:var(--ink-2)}
+.fa-starters button{display:block;width:100%;margin-top:8px;padding:10px 14px;text-align:left;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--paper);color:var(--ink);font:500 15px/1.35 var(--font);cursor:pointer}
+.fa-starters button:hover{border-color:var(--sapphire);color:var(--sapphire)}
+.fa-form{display:flex;align-items:flex-end;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.fa-form textarea{flex:1;resize:none;overflow-y:auto;scrollbar-width:none;min-height:44px;max-height:120px;padding:11px 12px;border:1px solid var(--line);border-radius:var(--r-sm);font:400 16px/1.4 var(--font);color:var(--ink)}
+.fa-form textarea:focus{outline:2px solid var(--sapphire);outline-offset:-1px}
+.fa-send{width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:var(--r-sm);background:var(--gold);color:var(--gold-ink);cursor:pointer}
+.fa-send svg{width:20px;height:20px}.fa-send:hover{background:#1B2F96}.fa-send:disabled{opacity:.4;cursor:default}
+.fa-foot{margin:0;padding:0 14px 12px;font-size:12.5px;line-height:1.4;color:var(--ink-2)}
+.fa-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(prefers-reduced-motion:reduce){.fa-wait span{animation:none;opacity:1}}
+@media(max-width:480px){.fa-panel{position:fixed;inset:auto 8px 8px 8px;width:auto;height:calc(100dvh - 16px)}}
